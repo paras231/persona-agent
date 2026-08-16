@@ -12,6 +12,8 @@ from app.config import get_settings
 from app.db.models import Base
 from app.db.session import engine
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO)
 
 
